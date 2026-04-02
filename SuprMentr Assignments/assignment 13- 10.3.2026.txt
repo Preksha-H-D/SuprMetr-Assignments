@@ -1,0 +1,26 @@
+Spam Classifier Thinking
+
+1. Features (Input to Model)
+    Message text (words used)
+    Number of links
+    Presence of spam words (win, free, offer)
+    Sender email/number
+    Message length
+
+2. Data Needed
+    Collection of emails/messages
+    Labeled data:
+    Spam (1)
+    Not Spam (0)
+
+3. Output
+    Prediction:
+    Spam 
+    Not Spam 
+
+4. Possible Mistakes
+    False Positive:
+        Important email marked as spam
+    False Negative:
+        Spam message marked as normal
+    Model may fail on new types of spam messages

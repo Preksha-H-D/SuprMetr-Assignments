@@ -1,0 +1,9 @@
+KNN in Real Life (Netflix Example):
+
+KNN (K-Nearest Neighbors) works by finding items/users that are most similar.
+
+In Netflix:
+
+If you watch action movies,
+The system finds users with similar taste
+Then recommends movies they liked

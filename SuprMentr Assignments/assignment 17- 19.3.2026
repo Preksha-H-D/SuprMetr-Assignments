@@ -1,0 +1,23 @@
+Mini Project Proposal
+
+Problem:
+Detect UPI Fraud Transactions to prevent financial loss.
+
+Dataset:
+Transaction amount
+Sender & receiver ID
+Time of transaction
+Transaction type
+Label (Fraud / Not Fraud)
+
+Algorithm:
+Logistic Regression / Decision Tree
+Model learns patterns of fraud transactions
+
+Expected Output:
+    Predict whether a transaction is:
+        Fraud 
+        Safe 
+
+Conclusion:
+This system helps banks and users detect fraud quickly and improve security.

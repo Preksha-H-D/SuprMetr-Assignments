@@ -1,0 +1,5 @@
+Improves accuracy of results
+Removes incorrect or duplicate data
+Handles missing values properly
+Makes data consistent and easy to analyze
+Helps ML models give better predictions

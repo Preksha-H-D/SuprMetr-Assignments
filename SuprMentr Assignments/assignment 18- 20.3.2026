@@ -1,0 +1,31 @@
+Messy Sentences & Issues:
+
+"Hiiiii broooo!!! 😂😂" → Slang, emoji
+"I luv this moviee" → Typo
+"OMG!!! this is sooo gud" → Slang, typo
+"Wat r u doing??" → Slang
+"Thiss is amazng!" → Typo
+"LOL 😂 that was funny" → Emoji
+"gud mrng!!" → Slang
+"I canttt belieeve this" → Typo
+"heyyyy!!!" → Extra characters
+"so happppy 😊" → Emoji, typo
+"Plzz help meee" → Slang
+"okk byeee" → Extra letters
+"That was awsm!" → Slang
+"I will cm soon" → Slang
+"gr8 job!!" → Slang
+"Nooooo wayyy" → Extra letters
+"hahaha 😂😂😂" → Emoji
+"Thnx alottt" → Slang, typo
+"u r amazing" → Slang
+"This iss goood" → Typo
+
+
+Preprocessing Needed:
+
+Convert text to lowercase
+Remove punctuation & emojis
+Correct spelling mistakes
+Remove stopwords (is, the, etc.)
+Normalize repeated letters

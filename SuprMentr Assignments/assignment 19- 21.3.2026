@@ -1,0 +1,27 @@
+import string
+
+
+stopwords = ["is", "the", "a", "an", "and", "to", "in", "of"]
+
+def clean_text(text):
+    
+    text = text.lower()
+    
+   
+    text = text.translate(str.maketrans("", "", string.punctuation))
+    
+    
+    words = text.split()
+    
+    
+    words = [word for word in words if word not in stopwords]
+    
+    
+    return " ".join(words)
+
+
+sentence = "Hello!!! This is a SAMPLE text, to clean."
+cleaned = clean_text(sentence)
+
+print("Original:", sentence)
+print("Cleaned:", cleaned)

@@ -1,0 +1,8 @@
+Customer Groups:
+
+High Income – High Spending:
+    Valuable customers, target for premium products
+Low Income – High Spending:
+    Impulsive buyers, offer discounts
+High Income – Low Spending:
+    Potential customers, need engagement

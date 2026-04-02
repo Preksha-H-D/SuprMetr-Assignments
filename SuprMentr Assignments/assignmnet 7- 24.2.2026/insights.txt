@@ -1,0 +1,5 @@
+1.The Marks column has the highest value (95), showing the top-performing student.
+2.There are missing values in Marks and Attendance, so data cleaning is needed.
+3.Most students scored between 70 and 95, showing consistent performance.
+4.Attendance is generally high (above 80%), indicating good participation.
+5.The dataset is small and structured, making it easy for analysis and learning.

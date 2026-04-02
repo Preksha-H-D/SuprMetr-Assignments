@@ -1,0 +1,31 @@
+ML Idea Generator
+
+1. College – Student Performance Prediction
+Problem: Predict student marks
+Input: Attendance, study hours, past marks
+Output: Expected final score / grade
+
+2. Healthcare – Disease Prediction
+Problem: Predict if a patient has a disease
+Input: Age, symptoms, medical history
+Output: Disease prediction (Yes/No)
+
+3. Shopping – Product Recommendation
+Problem: Suggest products to users
+Input: User search history, past purchases
+Output: Recommended products list
+
+4. College – Bus Delay Prediction
+Problem: Predict bus arrival delay
+Input: Traffic data, weather, time
+Output: Estimated arrival time
+
+5. Healthcare – Medicine Reminder System
+Problem: Remind patients to take medicine
+Input: Patient schedule, prescription data
+Output: Alerts/notifications
+
+6. Shopping – Price Prediction
+Problem: Predict product price
+Input: Brand, features, demand
+Output: Expected price
